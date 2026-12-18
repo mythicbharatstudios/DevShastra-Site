@@ -7,6 +7,7 @@ Served by GitHub Pages at **<https://mythicbharatstudios.github.io/DevShastra-Si
 | File | What it is | Live at |
 |---|---|---|
 | `index.html` | The privacy policy. Required by Google Play, and linked from inside the app. | [/](https://mythicbharatstudios.github.io/DevShastra-Site/) |
+| `delete-data.html` | How to delete your data. Required by Play's Data safety form, which needs a public URL. | [/delete-data.html](https://mythicbharatstudios.github.io/DevShastra-Site/delete-data.html) |
 | `config.json` | The switches the installed app reads on every start. **This file is the control panel.** | [/config.json](https://mythicbharatstudios.github.io/DevShastra-Site/config.json) |
 
 ## How the app is controlled from here
