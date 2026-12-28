@@ -1,7 +1,7 @@
 {
-  "version": 1,
+  "version": 2,
   "ads": true,
-  "premium": true,
+  "premium": false,
   "contests": true,
   "contentUpdates": true,
   "minVersionCode": 0,
